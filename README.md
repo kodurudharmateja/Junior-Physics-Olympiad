@@ -1,4 +1,4 @@
-# Junior-Physics-Olympiad
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/ed356fe3-b457-488d-9c7a-0dff029a1d9f" /># Junior-Physics-Olympiad
 https://www.jpo.org.in/
 # Junior Physics Olympiad (JPO)
 
@@ -7,6 +7,8 @@ https://www.jpo.org.in/
 🌐 **Live Website:** https://www.jpo.org.in/
 
 ---
+
+
 
 ## Overview
 
